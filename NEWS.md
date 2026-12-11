@@ -67,7 +67,7 @@ Changed maintainer.
 
 # flexdashboard 0.5.1
 
-* Fixed [#149](https://github.com/rstudio/flexdashboard/issues/149): a compatability issue when using Pandoc 2.0. ([#150](https://github.com/rstudio/flexdashboard/pull/150))
+* Fixed [#149](https://github.com/rstudio/flexdashboard/issues/149): a compatibility issue when using Pandoc 2.0. ([#150](https://github.com/rstudio/flexdashboard/pull/150))
 
 * Fixed [#139](https://github.com/rstudio/flexdashboard/issues/139): remove previous valueBox handlers when rebinding.
 
